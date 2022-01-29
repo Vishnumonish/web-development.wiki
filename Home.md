@@ -3,11 +3,13 @@ Welcome to the web-development wiki!
 
 Name:  Vishnumonish Kankanala
 Email: VKM5P@umsystem.edu	
-Github link:
+Github link:  https://github.com/Vishnumonish/web-development/tree/main/ICP_1
 
-Partner name: 
-Partner email:
-Partner github link:
+Partner name: Rajendra Kumar Ganji
+Partner email: RGN42@umsystem.edu			
+Partner github link: https://github.com/Rajendraganji/WebCourse2022/tree/main/WebPart/ICP1
+
+
 
 
 1)Installed VS Code 
